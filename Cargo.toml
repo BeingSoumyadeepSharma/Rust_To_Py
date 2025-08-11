@@ -1,0 +1,16 @@
+[package]
+name = "rust_to_py"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "rust_to_py"
+crate-type = ["cdylib"]
+
+[dependencies]
+prettyplease = "0.2.36"
+proc-macro2 = "1.0.95"
+pyo3 = "0.25.0"
+quote = "1.0.40"
+syn = { version = "2.0.104", features = ["full"] }
